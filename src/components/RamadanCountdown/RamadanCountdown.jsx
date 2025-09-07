@@ -10,7 +10,6 @@ const RamadanCountdown = () => {
   const targetDateGMT5 = new Date(
     targetDateUTC.toLocaleString("en-US", { timeZone: "Asia/Karachi" })
   );
-
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
     hours: 0,
@@ -24,9 +23,7 @@ const RamadanCountdown = () => {
       const nowGMT5 = new Date(
         new Date().toLocaleString("en-US", { timeZone: "Asia/Karachi" })
       );
-
       const diff = targetDateGMT5 - nowGMT5;
-
       if (diff <= 0) {
         setTimeLeft({ days: 0, hours: 0, minutes: 0, seconds: 0 });
         return;
